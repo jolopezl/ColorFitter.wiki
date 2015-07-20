@@ -3,8 +3,10 @@
 
 ## Download and run the code
 
-$ git clone https://github.com/jorgext/iFit
+To download, compile and run the code:
 
-$ make
+`$ git clone https://github.com/jorgext/iFit`
 
-$ ./ifitx.exe
+`$ make`
+
+`$ ./ifitx.exe`
